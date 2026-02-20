@@ -1,0 +1,15 @@
+/Users/romantyler/repos/HelloWorld/HelloWorld/bin/Debug/net10.0/HelloWorld
+/Users/romantyler/repos/HelloWorld/HelloWorld/bin/Debug/net10.0/HelloWorld.deps.json
+/Users/romantyler/repos/HelloWorld/HelloWorld/bin/Debug/net10.0/HelloWorld.runtimeconfig.json
+/Users/romantyler/repos/HelloWorld/HelloWorld/bin/Debug/net10.0/HelloWorld.dll
+/Users/romantyler/repos/HelloWorld/HelloWorld/bin/Debug/net10.0/HelloWorld.pdb
+/Users/romantyler/repos/HelloWorld/HelloWorld/obj/Debug/net10.0/HelloWorld.GeneratedMSBuildEditorConfig.editorconfig
+/Users/romantyler/repos/HelloWorld/HelloWorld/obj/Debug/net10.0/HelloWorld.AssemblyInfoInputs.cache
+/Users/romantyler/repos/HelloWorld/HelloWorld/obj/Debug/net10.0/HelloWorld.AssemblyInfo.cs
+/Users/romantyler/repos/HelloWorld/HelloWorld/obj/Debug/net10.0/HelloWorld.csproj.CoreCompileInputs.cache
+/Users/romantyler/repos/HelloWorld/HelloWorld/obj/Debug/net10.0/HelloWorld.dll
+/Users/romantyler/repos/HelloWorld/HelloWorld/obj/Debug/net10.0/refint/HelloWorld.dll
+/Users/romantyler/repos/HelloWorld/HelloWorld/obj/Debug/net10.0/HelloWorld.pdb
+/Users/romantyler/repos/HelloWorld/HelloWorld/obj/Debug/net10.0/HelloWorld.genruntimeconfig.cache
+/Users/romantyler/repos/HelloWorld/HelloWorld/obj/Debug/net10.0/ref/HelloWorld.dll
+/Users/romantyler/repos/HelloWorld/HelloWorld/obj/Debug/net10.0/HelloWorld.sourcelink.json
